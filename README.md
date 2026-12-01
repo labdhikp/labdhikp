@@ -45,9 +45,9 @@ I have experience in database management, data cleaning, data validation, spread
 
 ## 💼 Professional Experience
 
-- **Executive Assistant — Indian Plumbing Association (IPA):** Database management, data cleaning, reporting, dashboards and operational coordination.
-- **Travel Management Intern — Gold Coast Films LLP:** Travel records, data accuracy and operational reporting.
-- **Assistant Virtual Internship Programme Manager — IIDE:** Onboarding and performance tracking for 500+ interns.
+- **Executive Assistant - Indian Plumbing Association (IPA):** Database management, data cleaning, reporting, dashboards and operational coordination.
+- **Travel Management Intern - Gold Coast Films LLP:** Travel records, data accuracy and operational reporting.
+- **Assistant Virtual Internship Programme Manager - IIDE:** Onboarding and performance tracking for 500+ interns.
 
 ## 🎓 Education
 
