@@ -56,4 +56,4 @@ I have experience in database management, data cleaning, data validation, spread
 
 ## 🤝 Connect With Me
 
-- LinkedIn:(https://www.linkedin.com/in/labdhi-parekh-706665245/)
+- LinkedIn: https://www.linkedin.com/in/labdhi-parekh-706665245/
