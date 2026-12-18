@@ -14,11 +14,11 @@ My interests include data analytics, exploratory data analysis, dashboard develo
 - **Spreadsheets:** Microsoft Excel, Formulas, PivotTables, Slicers
 - **Tools & Platforms:** MySQL, Jupyter Notebook, RStudio
 
-## 📂 Featured Data Analytics Project
+## 📂 Featured Data Analytics Projects
 
-### 🍽️ Restaurant Data Analysis & Star Restaurant Finder – Tableau
+### 🍽️ 1. Restaurant Data Analysis & Star Restaurant Finder – Tableau
 
-**Tools:** Tableau Public, Excel
+**Tools:** Tableau, Excel
 
 An interactive data analysis project exploring restaurant performance, customer preferences, ratings, pricing patterns and service availability.
 
@@ -30,7 +30,23 @@ An interactive data analysis project exploring restaurant performance, customer 
 - Explored relationships between restaurant ratings, average cost and cuisine variety.
 - Developed four interactive Tableau dashboards, including a Star Restaurant Finder.
 
-🔗 **Project Repository:** [View Project](https://github.com/YOUR-USERNAME/restaurant-data-analysis-tableau)
+🔗 **[View Project Repository](https://github.com/labdhikp/restaurant-data-analysis-tableau)**
+
+### ❤️ 2. Heart Disease Analysis & Interactive Tableau Dashboard
+
+**Tools:** Tableau
+
+An interactive healthcare data analysis project exploring patient characteristics, health indicators and their relationship with heart disease.
+
+**Project Highlights:**
+- Analysed heart disease distribution across different age groups and genders.
+- Explored chest pain types and their relationship with heart disease.
+- Examined cholesterol levels and maximum heart rate patterns.
+- Analysed exercise-induced angina and major blood vessel categories.
+- Created eight visualisations covering demographic and clinical indicators.
+- Developed an interactive Tableau dashboard to bring the analysis together.
+
+🔗 **[View Project Repository](https://github.com/labdhikp/heart-disease-analysis-tableau)**
 
 ## 💼 Professional Experience
 
